@@ -1,0 +1,12 @@
+{
+  "name": "merenta-carrusel",
+  "owner": { "name": "genexix05" },
+  "metadata": { "description": "Skills para crear carruseles de TikTok en Canva" },
+  "plugins": [
+    {
+      "name": "carrusel",
+      "source": "./plugins/carrusel",
+      "description": "Crea carruseles de TikTok «En qué gasto mi sueldo siendo X en Y» con guion, tonos y plantilla de Canva"
+    }
+  ]
+}
